@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Watch Shop</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 200px;
+  background: linear-gradient(180deg, #111, #222);
+  height: 100vh;
+  position: fixed;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover {
+  background: #444;
+}
+
+/* MAIN */
+.main {
+  margin-left: 220px;
+  padding: 25px;
+}
+
+.main h2 {
+  margin-bottom: 20px;
+}
+
+/* PRODUCTS */
+.videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.video {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.video:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.video img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.video-title {
+  font-weight: bold;
+  margin: 12px 0 5px;
+  font-size: 16px;
+}
+
+.video-channel {
+  color: #2c3e50;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #e67e22;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.buy-btn {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 16px;
+  background: #111;
+  color: #fff;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.buy-btn:hover {
+  background: #e67e22;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .main {
+    margin-left: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <a href="#"> Home</a>
+  <a href="#"> Metal Watches</a>
+  <a href="#">Pocket Watches</a>
+  <a href="#"> Outdoor Watches</a>
+</div>
+
+<div class="main">
+  <h2>Watch Collection</h2>
+
+  <div class="videos">
+
+    <div class="video">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+      <div class="video-title">Metal Watch</div>
+      <div class="price">€250</div>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="video">
+      <img src="https://eu-images.contentstack.com/v3/assets/blt7dcd2cfbc90d45de/blt3898bb5cf96d2b03/60dc29045543520fcbc43e86/42-3eed69c96288d1dc2ef9845001398f1e9.jpg">
+      <div class="video-title">Pocket Watch</div>
+      <div class="price">€180</div>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="video">
+     <img src="https://res.garmin.com/subcategory/WW/OUTDOOR-REC/OUTDOOR-REC-CARD_ENDURO-3.png">
+      <div class="video-title">Outdoor Watch</div>
+      <div class="price">€120</div>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
